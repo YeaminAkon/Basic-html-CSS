@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .board{
+            background-color: solid white;
+            border: 3px solid black;
+            height: 900px;
+            width: 90%;
+            margin: 50px;
+            padding: 50px;
+            background-size: cover;
+        }
+        .notic-static{
+            border: 1px solid black;
+            background-color: rgb(2, 20, 37);
+            position: static;
+        }
+
+        .notic-relative{
+            border: 1px solid black;
+            background-color: rgb(66, 85, 102);
+            position: relative;
+        }
+
+        .notic-sticky{
+            border: 1px solid black;
+            background-color: rgb(166, 71, 164);
+            position: sticky;
+        }
+
+        .notic-fixed{
+            border: 1px solid black;
+            background-color: rgb(140, 162, 182);
+            position: fixed;
+        }
+        .notic-ab{
+            border: 1px solid black;
+            background-color: rgb(18, 87, 152);
+            position:absolute;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="board">
+        <div class="notic-static">
+            Notic 
+        </div>
+          <div class="notic-relative">
+            Notic 
+        </div>
+          <div class="notic-fixed">
+            Notic 
+        </div>
+          <div class="notic-sticky">
+            Notic 
+        </div>
+          <div class="notic-ab">
+            Notic 
+        </div>
+       
+
+    </div>
+</body>
+</html>

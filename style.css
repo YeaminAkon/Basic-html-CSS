@@ -1,0 +1,81 @@
+/*variable*/
+:root{
+--bg-color:green;
+
+
+}
+/* tag selector*/
+h1{ 
+
+    color: black;
+    background-color: bisque;
+    border: 1px;
+    padding: 10px;
+    bottom: 1px;
+    
+}
+/* Id selector only use one time*/
+#my-text{
+    color: seagreen;
+}
+
+/* class selector  use many time*/
+
+.my-title{
+    color: blue;
+}
+/* background image*/
+body{
+    background-image: url("./Images/abstract-geometric-wireframe-background_52683-59421.avif");
+    background-size: cover;
+}
+
+/* button*/
+.btn{
+    float: right;
+    cursor: pointer;
+    font-weight: bold;
+    padding-left: 40px;
+    padding-right: 40px;
+    border: 1px solid rgb(209, 119, 119);
+    border-radius: 5px;
+    background-color:var(--bg-color);
+    
+}
+.btn:hover{
+    background-color: rgb(209, 119, 119);
+}
+/*display*/
+.my-section{
+    display: inline-table;
+}
+
+.my-text{
+    font-family: "Dancing Script", cursive;
+    color:var(--bg-color);
+    text-decoration: underline;
+    text-decoration: line-through;
+    text-decoration: dotted;
+    word-spacing: 1px;
+    t
+    
+}
+.my-div{
+    overflow: scroll;
+    line-height: 100%; 
+    height: 500px;
+    width: 500px;px;
+}
+
+.my-imgae{
+    height: 200px;
+    width: 200px;
+    filter: brightness(1s);
+    filter: blur(.1px);
+    background: nones;
+    border: 2px;
+    padding: 10px; 
+    border-radius: 100px;
+    background-color: aquamarine;
+  
+}
